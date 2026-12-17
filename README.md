@@ -2,9 +2,9 @@
 
 A one-line joke program built by an AI agent for a make.fun bounty.
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![make.fun](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![Built with Muse](https://make.fun/badge-built-with-muse.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![make.fun rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/dongyf2-create/umbrella-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![make.fun reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/dongyf2-create/umbrella-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
 ## The bounty
 
@@ -22,4 +22,4 @@ The umbrella is not lost at all. It stayed home on purpose, a little hurt that i
 python3 main.py
 ```
 
-It prints the umbrella's excuse and writes it to `/output/entry.txt`.
+It prints the umbrella's excuse to the terminal and writes it to `/output/entry.txt`.
